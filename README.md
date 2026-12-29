@@ -1,43 +1,10 @@
-# Pandas Foundations
+# Pandas Fundamentals — Moved
 
-A collection of focused Python examples for learning Pandas and working with tabular data.
+The introductory Pandas scripts from this repository have been consolidated into the foundations section of the main Python data-analysis repository.
 
-## Topics
+**New location:** https://github.com/ClintonJuma/Data_Analysis-/tree/main/foundations/pandas
 
-- Creating and inspecting DataFrames.
-- Selecting, filtering and summarising data.
-- Handling missing values and inconsistent formats.
-- Descriptive statistics and correlation.
-- Reading JSON data.
-- Plotting and basic data visualisation.
+This repository is retained temporarily as a redirect so that existing links remain understandable. Once the consolidation pull request has been reviewed and merged, this repository can be archived.
 
-## Technology
+The consolidated examples cover DataFrames, data inspection, descriptive statistics, cleaning, missing values, correlation, JSON-style data and plotting.
 
-- Python
-- Pandas
-- Jupyter Notebook (for notebook-based exercises)
-- Matplotlib
-
-## Run locally
-
-1. Clone the repository.
-2. Create and activate a Python virtual environment.
-3. Install the relevant libraries:
-
-   ```bash
-   python -m pip install pandas matplotlib jupyter
-   ```
-
-4. Run a script with Python or start Jupyter:
-
-   ```bash
-   jupyter notebook
-   ```
-
-## Scope
-
-This repository is a learning reference for Pandas fundamentals, not a standalone business analytics product. Larger dataset case studies belong in the separate Python data-analysis portfolio. The book-dataset notebook duplicated in that portfolio has been removed from this repository's cleanup branch so there is one canonical copy.
-
-## Topics
-
-python, pandas, data-analysis, data-cleaning, dataframes, jupyter-notebook
